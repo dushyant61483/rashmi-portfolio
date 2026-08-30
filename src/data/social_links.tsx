@@ -11,27 +11,27 @@ interface SocialLink {
 const socialLinks: SocialLink[] = [
   {
     name: "Email",
-    url: "mailto:ezradev21@gmail.com",
+    url: "mailto:rashmiran1972@gmail.com",
     icon: <AiFillMail />,
   },
   {
     name: "GitHub",
-    url: "https://github.com/ezdev21",
+    url: "https://github.com/enthicVI",
     icon: <AiFillGithub />,
   },
   {
     name: "LinkedIn",
-    url: "https://www.linkedin.com/in/ezdev21/",
+    url: "https://www.linkedin.com/in/rashmi-ranjan-nayak-a0429b3a3/",
     icon: <FaLinkedinIn />,
   },
   {
     name: "Telegram",
-    url: "https://t.me/ezdev21",
+    url: "",
     icon: <FaTelegram />,
   },
   {
     name: "WhatsApp",
-    url: "https://wa.me/251921619659",
+    url: "https://wa.me/9040879020",
     icon: <FaWhatsapp />,
   },
   {
@@ -41,7 +41,7 @@ const socialLinks: SocialLink[] = [
   },
   {
     name: "Telegram Channel",
-    url: "https://t.me/ezracodes",
+    url: "",
     icon: <FaTelegram />,
   },
   // {

@@ -56,9 +56,9 @@ function Home() {
                   I'M
                   <strong className="text-primary-foreground">
                     {" "}
-                    EZRA
+                    RASHMI
                   </strong>{" "}
-                  FIKADU
+                  RANJAN
                 </h1>
                 <div>
                   <Type />

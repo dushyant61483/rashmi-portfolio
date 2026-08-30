@@ -1,12 +1,12 @@
 export const home: string[] = [
-  "Hey There! I am a Senior Software Engineer from Addis Ababa, Ethiopia, holding a BSc in Electrical and Computer Engineering from Addis Ababa University. I enjoy creating applications that are both beautiful and highly functional, and I am always eager to learn new technologies and develop professionally.",
+  "Hey there! I am a Computer Science & Engineering student at Lovely Professional University with a focus on data analytics, databases, and AI-driven applications. I enjoy building practical, high-impact systems—like virtual hospital management platforms—and developing patent-oriented solutions at the intersection of engineering and healthcare technology. I am always eager to bridge the gap between technical research and real-world community impact while expanding my technical skill set."
 ];
 
 export const about: string[] = [
-  "Hello there! My interest in computers began early, when I was first introduced to them in Grade 3. During high school, I developed a strong passion for Mathematics and Physics, which naturally led me to pursue Electrical and Computer Engineering at Addis Ababa University.",
-  "At university, I began exploring software development more deeply, starting with C++ and solving algorithmic challenges on Project Euler, then expanded into full-stack development, gaining in-depth experience with React, Vue, Laravel, and Node.js. While still a student, my consistent GitHub contributions helped me secure my first professional role—reinforcing my belief in learning through hands-on practice.",
-  "I fully immersed myself in becoming a better software engineer, dedicating significant time to solving complex problems and building impactful projects. I strongly believe that the most effective way to learn is by doing, which is why I continuously seek opportunities to apply my skills to real-world challenges.",
-  "Driven by curiosity and a desire for continuous growth, I am always pushing my boundaries and deepening my expertise. I am excited to contribute to meaningful, challenging projects that create lasting value.",
+  "Hello there! My interest in technology began early, driven by a natural curiosity for how systems work. Throughout high school, developing a strong foundation in analytical problem-solving led me directly to pursue Computer Science & Engineering at Lovely Professional University.",
+  "At university, I immersed myself in core software engineering—starting with C, C++, and Data Structures and Algorithms—before expanding into Python, cloud architectures, and agentic AI workflows. By actively building practical systems like hospital management platforms and patent-oriented healthcare solutions, I cemented my belief in learning through rigorous, hands-on implementation.",
+  "I focus heavily on continuous technical growth, dedicating significant time to solving algorithmic challenges, designing scalable databases, and exploring large language model operations. I firmly believe engineering excellence comes from execution, which is why I consistently test my capabilities on complex, end-to-end builds.",
+  "Driven by curiosity and technical depth, I am constantly pushing my limits across AI systems and software architecture. I look forward to contributing to challenging, high-impact projects that solve real-world problems."
 ];
 
 interface Quote {

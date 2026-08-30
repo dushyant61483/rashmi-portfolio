@@ -1,11 +1,8 @@
-import ecommerce from "@/assets/Projects/ecommerce_optimized.png";
-import video_sharing from "@/assets/Projects/video-sharing_optimized.png";
-import pool from "@/assets/Projects/pool_logo.jpg";
-import madot from "@/assets/Projects/madot_optimized.png";
-import union from "@/assets/Projects/union_optimized.png";
-import originland from "@/assets/Projects/originland_optimized.jfif";
-import jestra from "@/assets/Projects/jestra_optimized.png";
-import biritu from "@/assets/Projects/biritu_logo.jpg";
+import virtualHospital from "@/assets/Projects/download.jpg";
+import thermalLid from "@/assets/Projects/thermal_lid_optimized.png";
+import malariaDiagnostic from "@/assets/Projects/malaria_diagnostic_optimized.png";
+import azureAi from "@/assets/Projects/azure_ai_optimized.png";
+import dataAnalytics from "@/assets/Projects/data_analytics_optimized.png";
 
 export interface ProjectProps {
   imgPath: string;
@@ -15,96 +12,65 @@ export interface ProjectProps {
   demoLink?: string;
   ghLink?: string;
   order: number;
-  skills?: string[];
+  skills: string[];
 }
 
 export const projects: ProjectProps[] = [
   {
-    imgPath: video_sharing,
+    imgPath: virtualHospital,
     isBlog: false,
-    title: "Video sharing",
+    title: "Healthcare Virtual Hospital Management System",
     description:
-      "video streaming and sharing platform where users can watch, like, and comment on videos, subscribe to channels, and receive personalized recommendations. Users can also create their own channels, upload and organize videos, and engage with a community through comments and interactions. The application supports video streaming, content management, and user-driven engagement features.",
+      "A comprehensive digital hospital management platform designed to organize and streamline patient records, appointments, and clinical workflows. Features secure, role-based access for patients and medical practitioners, dynamic database querying, and an intuitive UI to digitize healthcare administration.",
     demoLink: "",
-    ghLink: "https://github.com/ezdev21/video-sharing",
+    ghLink: "",
     order: 1,
-    skills: [],
+    skills: ["Python", "MySQL", "MongoDB", "Streamlit", "UI Design", "Healthcare Workflow"],
   },
   {
-    imgPath: ecommerce,
+    imgPath: thermalLid,
     isBlog: false,
-    title: "Ecommerce",
+    title: "Heat-Saving Smart Cooking Lid (Patent Drafting)",
     description:
-      "An e-commerce web application that allows users to browse products, add items to a cart, and place orders. It provides sellers with tools to manage products, inventory, orders, and customers, delivering a complete online shopping experience.",
+      "An intellectual property concept structured into a patent framework focused on maximizing thermal efficiency during cooking. Covers functional mechanics, heat retention principles, novelty claims, and technical schematics aimed at reducing household energy loss.",
     demoLink: "",
-    ghLink: "https://github.com/ezdev21/ecommerce",
+    ghLink: "",
     order: 2,
-    skills: [],
+    skills: ["Thermodynamics", "Patent Drafting", "Product Design", "Technical Research"],
   },
   {
-    imgPath: biritu,
+    imgPath: malariaDiagnostic,
     isBlog: false,
-    title: "Biritu",
+    title: "Saliva-Based Plasmodium Detection Kit (Patent Drafting)",
     description:
-      "A Digital Savings Account (Biritu) is an electronic version of a regular Savings Account. With a paperless, quick and secure account opening process",
+      "A biomedical diagnostic patent concept utilizing non-invasive saliva biomarkers for early detection of Plasmodium infections. Formulates the complete diagnostic workflow, technical methodology, and testing components tailored for low-cost, decentralized point-of-care healthcare.",
     demoLink: "",
     ghLink: "",
     order: 3,
-    skills: [],
+    skills: ["Biomedical Diagnostics", "Patent Drafting", "Healthcare Technology", "Problem Identification"],
   },
   {
-    imgPath: pool,
+    imgPath: azureAi,
     isBlog: false,
-    title: "Pool Taxi",
+    title: "Azure AI Solutions & Cloud Workflows",
     description:
-      "Pool Taxi is a technology-based company that works in providing cost effective and technologically advanced platforms to the society. It offers transportation services to people, organizations, and institutions.",
+      "Applied machine learning and cloud service integration using Microsoft Azure. Implements automated data pipelines, predictive models, and agentic workflows to structure and process complex datasets efficiently.",
     demoLink: "",
     ghLink: "",
-    order: 1,
-    skills: [],
+    order: 4,
+    skills: ["Microsoft Azure", "Python", "AI Solutions", "Cloud Architecture"],
   },
   {
-    imgPath: jestra,
+    imgPath: dataAnalytics,
     isBlog: false,
-    title: "Jestra",
+    title: "Medical & Engineering Data Analytics Suite",
     description:
-      "Logistics management ensures a company has sufficient resources to fulfill client needs through the manufacturing of products, and that the products can be delivered accurately and in good condition.",
+      "Data pipeline and analytics projects utilizing Python, SQL, and Excel for exploratory data analysis, statistical modeling, and interactive dashboards to translate raw data into actionable decision-making metrics.",
     demoLink: "",
     ghLink: "",
-    order: 2,
-    skills: [],
-  },
-  {
-    imgPath: madot,
-    isBlog: false,
-    title: "Madot Solutions",
-    description:
-      "The company's mission is to promote problem-solving within our organization; produce, deliver, and support technology to make it more accessible to our customers. Increasing the capital of the organization, creating job opportunities, playing a significant role in the economic development of our country.",
-    demoLink: "",
-    ghLink: "",
-    order: 3,
-    skills: [],
-  },
-  {
-    imgPath: union,
-    isBlog: false,
-    title: "Union Academy",
-    description:
-      "Union academy dedicated to holistic education, fostering innovation, nurturing talents, and cultivating a vibrant learning community for future leaders.",
-    demoLink: "",
-    ghLink: "",
-    order: 1,
-    skills: [],
-  },
-  {
-    imgPath: originland,
-    isBlog: false,
-    title: "",
-    description:
-      "Origin land general trading PLC is registered in Ethiopia to engage in Agricultural products export mainly Green Arabica Coffee, Roasted Coffee, Minerals, oil seeds, pulses, spices industrial and chemical products import to Ethiopia.",
-    demoLink: "",
-    ghLink: "",
-    order: 2,
-    skills: [],
+    order: 5,
+    skills: ["Data Analysis", "SQL", "Excel", "Data Visualization", "Python"],
   },
 ];
+
+export default projects;

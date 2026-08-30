@@ -6,10 +6,10 @@ import { FaComputer } from "react-icons/fa6";
 const Education = () => {
   const education = [
     {
-      degree: "Bachelor of Science in Electrical and Computer Engineering",
-      school: "Addis Ababa University",
+      degree: "Bachelor of Technology in Computer Science and Engineering (Current)",
+      school: "Lovely Proffessional University",
       year: "",
-      specialization: "Specialized in Computer Stream",
+      specialization: "C, C++, Data Structures and Algorithms, Python, Cloud Architectures, Agentic AI Workflows",
     },
   ];
 

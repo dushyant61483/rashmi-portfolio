@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import ethiopianFlag from "@/assets/flags/ET.svg";
+import ethiopianFlag from "@/assets/flags/IN.svg";
 import americanFlag from "@/assets/flags/US.svg";
 // import franceFlag from "@/assets/flags/FR.svg";
 import { PiGlobeHemisphereWestBold } from "react-icons/pi";
@@ -7,7 +7,7 @@ import { PiGlobeHemisphereWestBold } from "react-icons/pi";
 const Languages = () => {
   const languages = [
     {
-      name: "Amharic",
+      name: "Hindi",
       level: "Native / Bilingual proficiency",
       src: ethiopianFlag,
     },

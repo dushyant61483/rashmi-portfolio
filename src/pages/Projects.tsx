@@ -1,59 +1,78 @@
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import ProjectCard from "@/components/ProjectCard";
 import { projects } from "@/data/projects";
 
-const variants = {
-  exit: {
-    initial: { opacity: 0 },
-    animate: {
-      opacity: 1,
-      transition: {
-        ease: "easeInOut",
-      },
-    },
-    x: "-100vw",
+const pageVariants: Variants = {
+  initial: {
     opacity: 0,
-    transition: { ease: "easeInOut", duration: 1 },
+    y: 20,
+  },
+  animate: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.5,
+      ease: "easeOut",
+    },
+  },
+  exit: {
+    opacity: 0,
+    transition: {
+      duration: 0.3,
+    },
   },
 };
 
-function Projects() {
+export default function Projects() {
   return (
-    <motion.section variants={variants} exit="exit">
-      <div className="pt-27 pb-7">
-        <div>
+    <motion.section
+      variants={pageVariants}
+      initial="initial"
+      animate="animate"
+      exit="exit"
+      className="w-full min-h-screen"
+    >
+      <div className="pt-24 pb-12">
+        <div className="container mx-auto px-4 md:px-8">
           <motion.div
-            initial={{ translateY: "-100px" }}
-            animate={{ translateY: "0px" }}
-            transition={{ type: "spring", stiffness: 300 }}
+            initial={{ translateY: -30, opacity: 0 }}
+            animate={{ translateY: 0, opacity: 1 }}
+            transition={{ type: "spring", stiffness: 260, damping: 20 }}
+            className="text-center mb-12"
           >
-            <h1 className="text-2xl md:text-4xl font-medium py-5 md:pb-15 text-center">
-              My Recent{" "}
-              <strong className="text-primary-foreground">Works </strong>
+            <h1 className="text-3xl md:text-5xl font-bold py-3 text-center">
+              Featured{" "}
+              <strong className="text-primary-foreground">Projects & Innovations</strong>
             </h1>
-            <p className="text-lg md:text-2xl max-md:font-light text-center md:leading-3">
-              Here are a few projects I've worked on recently.
+            <p className="text-base md:text-xl text-muted-foreground max-w-2xl mx-auto">
+              Systems built to turn technical coursework, database architecture, and applied research into functional tools.
             </p>
           </motion.div>
-          <div className="grid md:grid-cols-3 pb-2.5 px-2 md:px-16 overflow-hidden">
-            {projects.map((project) => (
-              <div className="md:px-6 md:py-12">
-                <ProjectCard
-                  imgPath={project.imgPath}
-                  isBlog={project.isBlog}
-                  title={project.title}
-                  description={project.description}
-                  ghLink={project.ghLink}
-                  order={project.order}
-                  skills={project.skills}
-                />
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 pb-10">
+            {projects && projects.length > 0 ? (
+              projects.map((project, index) => (
+                <div key={project.title || index} className="flex flex-col h-full">
+                  <ProjectCard
+                    imgPath={project.imgPath || ""}
+                    isBlog={Boolean(project.isBlog)}
+                    title={project.title || "Project"}
+                    description={project.description || ""}
+                    demoLink={project.demoLink || ""}
+                    ghLink={project.ghLink || ""}
+                    order={project.order ?? index}
+                    skills={project.skills || []}
+                  />
+                </div>
+              ))
+            ) : (
+              <div className="col-span-full text-center py-12 text-muted-foreground">
+                No projects found.
               </div>
-            ))}
+            )}
           </div>
         </div>
       </div>
     </motion.section>
   );
 }
-
-export default Projects;

@@ -2,11 +2,11 @@ import { motion } from "framer-motion";
 import { RiUserHeartLine } from "react-icons/ri";
 
 const softSkills = [
-  "Ability to write clean, efficient and documented code",
-  "Excellent problem-solving and analytical skills",
-  "Effective communication skill and team collaboration",
-  "Strong commitment to continuous learning and professional growth",
-];
+  "Analytical problem-solving and algorithmic thinking across complex systems",
+  "Patent-oriented technical drafting, research, and functional problem identification",
+  "Collaborative engineering and effective cross-functional team communication",
+  "Disciplined focus on continuous technical depth, code quality, and rapid iteration",
+  "Bridging technical research with practical, community-facing healthcare applications",];
 
 const SoftSkills = () => {
   return (
